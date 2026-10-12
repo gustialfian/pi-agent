@@ -49,7 +49,7 @@ Exercise the public interface appropriate to the claim. A UI claim requires UI a
 
 Prefer a persistent controller for agent-facing browser CLIs. Launch the isolated app and browser once, then keep them alive across commands until explicit shutdown. Let the agent compose feature commands against the same session without repeating startup, authentication, or fixture setup. Reuse an existing controller when available.
 
-For a web UI driven through Playwright, read [the web UI contract](references/web-ui-contract.md) before writing the CLI. It explains the preferred design: a typed registry of test IDs shared by the frontend, tests, and CLI, with commands that address elements by logical path. It also covers when to get approval before instrumenting product code.
+For a web UI driven through Playwright, read [ui-automation-contract](../ui-automation-contract/SKILL.md) and its contract and Playwright references before implementing selectors or writing the CLI. Use it as the source of truth for stable IDs, typed logical paths, runtime validation, and entity-scoped locators. Read [the verification integration notes](references/web-ui-contract.md) for approval boundaries and CLI-specific requirements.
 
 Example CLI shape for a browser-driven transfer app (adapt commands to the target repo; these are illustrative, not shipped tools):
 
