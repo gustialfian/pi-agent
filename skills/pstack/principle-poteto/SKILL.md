@@ -18,6 +18,7 @@ Read and apply the references relevant to the task:
 - Designing types and signatures, making illegal states unrepresentable, and exhausting variants: `references/type-system-discipline.md`.
 - Building rerunnable tools for non-trivial work: `references/build-the-lever.md`.
 - Verifying the real artifact before declaring completion: `references/prove-it-works.md`.
+- Assessing downstream breakage beyond a diff and proving the key safety assumption with real code: `references/blast-radius.md`.
 - Encoding recurring corrections and invariants in durable mechanisms: `references/encode-lessons-in-structure.md`.
 
 Choose the design scope from the user's intent: rethink the design when integrating a brand-new feature; favor a minimal coherent change for a bug or implementation fix.
